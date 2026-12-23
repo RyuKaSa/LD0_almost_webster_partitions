@@ -37,7 +37,7 @@ rational densities and on k sequences are not included.
 
 ## Limits
 
-- W. Kubiak, *Proportional Optimization and Fairness* (Springer, 2009), was not read. The bound ⌊k/2⌋ with no exact sequence (theorems 4 and 5) could be there or in other
+- W. Kubiak, *Proportional Optimization and Fairness* (Springer, 2009), was not read (no access). In general, the search was online only: an earlier proof that is not digitized can be missed. The bound ⌊k/2⌋ with no exact sequence (theorems 4 and 5) could be there or in other
   scheduling literature. The answer to Li's question (theorem 1, one exact sequence) is less probable there.
 - MathSciNet and zbMATH were not searched (no access). GitHub issues and pull requests were searched only by keyword.
 - The proof is short. An expert may know it, or it may be in a paper in other words.
