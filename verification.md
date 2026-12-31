@@ -28,6 +28,16 @@ Three separate levels. A higher level does not replace a lower level.
   and the rule fills each period separately. `partition.py` also checks it for each input.
 - **Limits of this review:** it was done by the same AI model (Claude Opus 5.6) that wrote the proof. It does not replace level 3.
 
+### Second AI review (Claude Opus 5.6, 2026-12-31)
+
+RyuKaSa left the review of this theorem to Claude. This is a second AI review in a new session. It is not a human review.
+
+- **Lean:** the file compiles again with the same 8 lines of output, and `leanchecker Proof` passes. The file is identical to the original one.
+- **Statement:** all input definitions and all final theorems were read next to the text of arXiv:2006.16237v4: Definition 2.1, Theorem 2.2 and Section 8. They match. `IsWebster` is equation (2.2), `Within 1` is equation (2.3), and `webster_three` keeps α exact, as in Theorem 2.2.
+- **Written proof:** the two inequalities in [solution.md](solution.md) were derived again step by step. They are correct.
+- **New numerical test** (written from the definitions, exact integers, not using the programs of this repo; the script is not in the repo): the sorting rule has an error of at most 1 for all 44,550 rational triples with denominator ≤ 90, α < 1/2 and β ≤ γ. 660,574 random k-tuples (2 ≤ k ≤ 9) agree with theorems 3 and 4. For (1/2, 1/4, 1/4) there is no solution with the error 1 on one period.
+- **Notes 2 and 3:** both are correct. In note 2, the paper says that perturbations of ⌈k/2⌉ are necessary for k equal densities. For odd k this is one too many: the error ⌊k/2⌋ is reached for k = 1 to 11 in the test.
+
 ## Numerical checks (independent of the proof)
 
 All were run again for this repo (arm64 macOS), with the same results.
@@ -39,6 +49,6 @@ All were run again for this repo (arm64 macOS), with the same results.
 
 ## Level 3: human review (RyuKaSa)
 
-- **Status:** not yet.
+- **Status:** not done. RyuKaSa left this review to Claude (see "Second AI review" above).
 - **To read:** `proof/Proof.lean` lines 1-62 (input) and the output lines in the table of [solution.md](solution.md), next to Definition 2.1 and Theorem 2.2 (p. 6) and Section 8 (pp. 23-24) of the paper. Also judge notes 2 and 3.
 - **Expert review:** not yet.
