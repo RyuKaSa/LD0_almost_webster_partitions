@@ -8,6 +8,8 @@ identifiers:
   - type: url
     value: "https://aixiv.online/abs/2612.13853"
     description: "aiXiv:2612.13853"
+doi: 10.5281/zenodo.25865222
+version: 1.0.0
 license: CC0-1.0
 date-released: 2027-01-01
 keywords: [Webster sequence, Beatty sequence, apportionment, just-in-time sequencing, Lean 4, AI-generated proof]
